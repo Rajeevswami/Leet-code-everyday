@@ -95,3 +95,15 @@ Final-Year B.Tech CSE (AI) | Python Full-Stack Developer
 ---
 
 ⭐ If you're on a similar DSA journey, feel free to fork this and start your own streak!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
