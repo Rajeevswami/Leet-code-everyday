@@ -1,11 +1,13 @@
 class Solution:
     def twoSum(self, nums, target):
-        seen = {}
+        d = dict()
 
-        for i, num in enumerate(nums):
-            complement = target - num
+        for i in range (len(nums)):
+            d[nums[i]]=i
+        for i in range (len(nums)):
+            need = target - nums[i]
+            if (need in d.keys() and d[need]!=i ):
+                return[i,d[need]]
 
-            if complement in seen:
-                return [seen[complement], i]
 
-            seen[num] = i
+        
