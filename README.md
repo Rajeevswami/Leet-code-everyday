@@ -122,4 +122,16 @@ Final-Year B.Tech CSE (AI) | Python Full-Stack Developer
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0088-merge-sorted-array) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/Rajeevswami/Leet-code-everyday/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
